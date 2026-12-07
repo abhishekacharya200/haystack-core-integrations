@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Coverage for src/haystack_integrations/tools/mcp/mcp_tool.py: 94%</title>
+    <title>Coverage for src/haystack_integrations/tools/mcp/mcp_tool.py: 93%</title>
     <link rel="icon" sizes="32x32" href="favicon_32_cb_c827f16f.png">
     <link rel="stylesheet" href="style_cb_4667309f.css" type="text/css">
     <script src="coverage_html_cb_54cfdca1.js" defer></script>
@@ -12,7 +12,7 @@
     <div class="content">
         <h1>
             <span class="text">Coverage for </span><b>src<span class="sep">/</span>haystack_integrations<span class="sep">/</span>tools<span class="sep">/</span>mcp<span class="sep">/</span>mcp_tool.py</b>:
-            <span class="pc_cov">94%</span>
+            <span class="pc_cov">93%</span>
         </h1>
         <aside id="help_panel_wrapper">
             <input id="help_panel_state" type="checkbox">
@@ -56,18 +56,18 @@
         </aside>
         <h2>
             <span class="text">540 statements &nbsp;</span>
-            <button type="button" class="run button_toggle_run" value="run" data-shortcut="r" title="Toggle lines run">514<span class="text"> run</span></button>
-            <button type="button" class="mis show_mis button_toggle_mis" value="mis" data-shortcut="m" title="Toggle lines missing">26<span class="text"> missing</span></button>
+            <button type="button" class="run button_toggle_run" value="run" data-shortcut="r" title="Toggle lines run">513<span class="text"> run</span></button>
+            <button type="button" class="mis show_mis button_toggle_mis" value="mis" data-shortcut="m" title="Toggle lines missing">27<span class="text"> missing</span></button>
             <button type="button" class="exc show_exc button_toggle_exc" value="exc" data-shortcut="x" title="Toggle lines excluded">0<span class="text"> excluded</span></button>
-            <button type="button" class="par run show_par button_toggle_par" value="par" data-shortcut="p" title="Toggle lines partially run">18<span class="text"> partial</span></button>
+            <button type="button" class="par run show_par button_toggle_par" value="par" data-shortcut="p" title="Toggle lines partially run">20<span class="text"> partial</span></button>
         </h2>
         <p class="text">
             <a id="prevFileLink" class="nav" href="z_d9bac6ba40d16fe7_compatibility_layer_py.html">&#xab; prev</a> &nbsp; &nbsp;
             <a id="indexLink" class="nav" href="index.html">&Hat; index</a> &nbsp; &nbsp;
             <a id="nextFileLink" class="nav" href="z_d9bac6ba40d16fe7_mcp_toolset_py.html">&#xbb; next</a>
             &nbsp; &nbsp; &nbsp;
-            <a class="nav" href="https://coverage.readthedocs.io/en/7.17.3">coverage.py v7.17.3</a>,
-            created at 2026-11-20 14:06 +0000
+            <a class="nav" href="https://coverage.readthedocs.io/en/7.17.5">coverage.py v7.17.5</a>,
+            created at 2026-12-07 16:22 +0000
         </p>
         <aside class="hidden">
             <button type="button" class="button_next_chunk" data-shortcut="j"></button>
@@ -559,10 +559,10 @@
     <p class="run"><span class="n"><a id="t475" href="#t475">475</a></span><span class="t">        <span class="nam">self</span><span class="op">.</span><span class="nam">args</span><span class="op">:</span> <span class="nam">list</span><span class="op">[</span><span class="nam">str</span><span class="op">]</span> <span class="op">=</span> <span class="nam">args</span> <span class="key">or</span> <span class="op">[</span><span class="op">]</span>&nbsp;</span><span class="r"></span></p>
     <p class="pln"><span class="n"><a id="t476" href="#t476">476</a></span><span class="t">        <span class="com"># Resolve Secret values in environment variables</span>&nbsp;</span><span class="r"></span></p>
     <p class="run"><span class="n"><a id="t477" href="#t477">477</a></span><span class="t">        <span class="nam">self</span><span class="op">.</span><span class="nam">env</span><span class="op">:</span> <span class="nam">dict</span><span class="op">[</span><span class="nam">str</span><span class="op">,</span> <span class="nam">str</span><span class="op">]</span> <span class="op">|</span> <span class="key">None</span> <span class="op">=</span> <span class="key">None</span>&nbsp;</span><span class="r"></span></p>
-    <p class="run"><span class="n"><a id="t478" href="#t478">478</a></span><span class="t">        <span class="key">if</span> <span class="nam">env</span><span class="op">:</span>&nbsp;</span><span class="r"></span></p>
-    <p class="run"><span class="n"><a id="t479" href="#t479">479</a></span><span class="t">            <span class="nam">self</span><span class="op">.</span><span class="nam">env</span> <span class="op">=</span> <span class="op">{</span>&nbsp;</span><span class="r"></span></p>
-    <p class="run run2"><span class="n"><a id="t480" href="#t480">480</a></span><span class="t">                <span class="nam">key</span><span class="op">:</span> <span class="op">(</span><span class="nam">value</span><span class="op">.</span><span class="nam">resolve_value</span><span class="op">(</span><span class="op">)</span> <span class="key">if</span> <span class="nam">isinstance</span><span class="op">(</span><span class="nam">value</span><span class="op">,</span> <span class="nam">Secret</span><span class="op">)</span> <span class="key">else</span> <span class="nam">value</span><span class="op">)</span> <span class="key">or</span> <span class="str">&quot;&quot;</span> <span class="key">for</span> <span class="nam">key</span><span class="op">,</span> <span class="nam">value</span> <span class="key">in</span> <span class="nam">env</span><span class="op">.</span><span class="nam">items</span><span class="op">(</span><span class="op">)</span>&nbsp;</span><span class="r"></span></p>
-    <p class="run run2"><span class="n"><a id="t481" href="#t481">481</a></span><span class="t">            <span class="op">}</span>&nbsp;</span><span class="r"></span></p>
+    <p class="par run show_par"><span class="n"><a id="t478" href="#t478">478</a></span><span class="t">        <span class="key">if</span> <span class="nam">env</span><span class="op">:</span>&nbsp;</span><span class="r"><span class="annotate short">478&#x202F;&#x219B;&#x202F;479</span><span class="annotate long">line 478 didn't jump to line 479 because the condition on line 478 was never true</span></span></p>
+    <p class="mis show_mis"><span class="n"><a id="t479" href="#t479">479</a></span><span class="t">            <span class="nam">self</span><span class="op">.</span><span class="nam">env</span> <span class="op">=</span> <span class="op">{</span>&nbsp;</span><span class="r"></span></p>
+    <p class="mis mis2 show_mis"><span class="n"><a id="t480" href="#t480">480</a></span><span class="t">                <span class="nam">key</span><span class="op">:</span> <span class="op">(</span><span class="nam">value</span><span class="op">.</span><span class="nam">resolve_value</span><span class="op">(</span><span class="op">)</span> <span class="key">if</span> <span class="nam">isinstance</span><span class="op">(</span><span class="nam">value</span><span class="op">,</span> <span class="nam">Secret</span><span class="op">)</span> <span class="key">else</span> <span class="nam">value</span><span class="op">)</span> <span class="key">or</span> <span class="str">&quot;&quot;</span> <span class="key">for</span> <span class="nam">key</span><span class="op">,</span> <span class="nam">value</span> <span class="key">in</span> <span class="nam">env</span><span class="op">.</span><span class="nam">items</span><span class="op">(</span><span class="op">)</span>&nbsp;</span><span class="r"></span></p>
+    <p class="mis mis2 show_mis"><span class="n"><a id="t481" href="#t481">481</a></span><span class="t">            <span class="op">}</span>&nbsp;</span><span class="r"></span></p>
     <p class="run"><span class="n"><a id="t482" href="#t482">482</a></span><span class="t">        <span class="nam">logger</span><span class="op">.</span><span class="nam">debug</span><span class="op">(</span><span class="fst">f&quot;</span><span class="fst">PROCESS: Created StdioClient for command: </span><span class="op">{</span><span class="nam">command</span><span class="op">}</span><span class="fst"> </span><span class="op">{</span><span class="str">&#x27; &#x27;</span><span class="op">.</span><span class="nam">join</span><span class="op">(</span><span class="nam">self</span><span class="op">.</span><span class="nam">args</span> <span class="key">or</span> <span class="op">[</span><span class="op">]</span><span class="op">)</span><span class="op">}</span><span class="fst">&quot;</span><span class="op">)</span>&nbsp;</span><span class="r"></span></p>
     <p class="pln"><span class="n"><a id="t483" href="#t483">483</a></span><span class="t">&nbsp;</span><span class="r"></span></p>
     <p class="run"><span class="n"><a id="t484" href="#t484">484</a></span><span class="t">    <span class="key">async</span> <span class="key">def</span> <span class="nam">connect</span><span class="op">(</span><span class="nam">self</span><span class="op">)</span> <span class="op">-&gt;</span> <span class="nam">list</span><span class="op">[</span><span class="nam">types</span><span class="op">.</span><span class="nam">Tool</span><span class="op">]</span><span class="op">:</span>&nbsp;</span><span class="r"></span></p>
@@ -1194,7 +1194,7 @@
     <p class="pln"><span class="n"><a id="t1110" href="#t1110">1110</a></span><span class="t">            <span class="com"># Extract more detailed error information from TaskGroup/ExceptionGroup exceptions</span>&nbsp;</span><span class="r"></span></p>
     <p class="run"><span class="n"><a id="t1111" href="#t1111">1111</a></span><span class="t">            <span class="nam">error_message</span> <span class="op">=</span> <span class="nam">str</span><span class="op">(</span><span class="nam">e</span><span class="op">)</span>&nbsp;</span><span class="r"></span></p>
     <p class="pln"><span class="n"><a id="t1112" href="#t1112">1112</a></span><span class="t">            <span class="com"># Handle ExceptionGroup to extract more useful error messages</span>&nbsp;</span><span class="r"></span></p>
-    <p class="run"><span class="n"><a id="t1113" href="#t1113">1113</a></span><span class="t">            <span class="key">if</span> <span class="nam">isinstance</span><span class="op">(</span><span class="nam">e</span><span class="op">,</span> <span class="nam">ExceptionGroup</span><span class="op">)</span><span class="op">:</span>&nbsp;</span><span class="r"></span></p>
+    <p class="par run show_par"><span class="n"><a id="t1113" href="#t1113">1113</a></span><span class="t">            <span class="key">if</span> <span class="nam">isinstance</span><span class="op">(</span><span class="nam">e</span><span class="op">,</span> <span class="nam">ExceptionGroup</span><span class="op">)</span><span class="op">:</span>&nbsp;</span><span class="r"><span class="annotate short">1113&#x202F;&#x219B;&#x202F;1121</span><span class="annotate long">line 1113 didn't jump to line 1121 because the condition on line 1113 was always true</span></span></p>
     <p class="par run show_par"><span class="n"><a id="t1114" href="#t1114">1114</a></span><span class="t">                <span class="key">if</span> <span class="nam">e</span><span class="op">.</span><span class="nam">exceptions</span><span class="op">:</span>&nbsp;</span><span class="r"><span class="annotate short">1114&#x202F;&#x219B;&#x202F;1121</span><span class="annotate long">line 1114 didn't jump to line 1121 because the condition on line 1114 was always true</span></span></p>
     <p class="run"><span class="n"><a id="t1115" href="#t1115">1115</a></span><span class="t">                    <span class="nam">first_exception</span> <span class="op">=</span> <span class="nam">e</span><span class="op">.</span><span class="nam">exceptions</span><span class="op">[</span><span class="num">0</span><span class="op">]</span>&nbsp;</span><span class="r"></span></p>
     <p class="run"><span class="n"><a id="t1116" href="#t1116">1116</a></span><span class="t">                    <span class="nam">error_message</span> <span class="op">=</span> <span class="op">(</span>&nbsp;</span><span class="r"></span></p>
@@ -1549,8 +1549,8 @@
             <a class="nav" href="index.html">&Hat; index</a> &nbsp; &nbsp;
             <a class="nav" href="z_d9bac6ba40d16fe7_mcp_toolset_py.html">&#xbb; next</a>
             &nbsp; &nbsp; &nbsp;
-            <a class="nav" href="https://coverage.readthedocs.io/en/7.17.3">coverage.py v7.17.3</a>,
-            created at 2026-11-20 14:06 +0000
+            <a class="nav" href="https://coverage.readthedocs.io/en/7.17.5">coverage.py v7.17.5</a>,
+            created at 2026-12-07 16:22 +0000
         </p>
     </div>
 </footer>
