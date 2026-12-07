@@ -1,6 +1,6 @@
 # Repository Coverage (google_genai)
 
-[Full report](https://htmlpreview.github.io/?https://github.com/deepset-ai/haystack-core-integrations/blob/python-coverage-comment-action-data-google_genai/htmlcov/index.html)
+[Full report](https://htmlpreview.github.io/?https://github.com/abhishekacharya200/haystack-core-integrations/blob/python-coverage-comment-action-data-google_genai/htmlcov/index.html)
 
 | Name                                                                                                 |    Stmts |     Miss |   Branch |   BrPart |   Cover |   Missing |
 |----------------------------------------------------------------------------------------------------- | -------: | -------: | -------: | -------: | ------: | --------: |
@@ -11,9 +11,9 @@
 | src/haystack\_integrations/components/generators/google\_genai/chat/chat\_generator.py               |      188 |        0 |       46 |        1 |     99% | 430-\>432 |
 | src/haystack\_integrations/components/generators/google\_genai/chat/interactions\_chat\_generator.py |      124 |        0 |       28 |        3 |     98% |219-\>exit, 225-\>exit, 407-\>400 |
 | src/haystack\_integrations/components/generators/google\_genai/chat/interactions\_utils.py           |      255 |        6 |      134 |        7 |     97% |217-221, 230-231, 236-\>234, 246-247, 554-\>557, 566-\>568, 568-\>570 |
-| src/haystack\_integrations/components/generators/google\_genai/chat/utils.py                         |      318 |       24 |      186 |       22 |     90% |234-235, 279-281, 289-\>298, 317-\>322, 361-363, 432-\>322, 495, 505-507, 545-\>579, 548-\>579, 553, 563-\>565, 566-571, 575-576, 592, 605, 616, 621-622, 710-\>681, 783-\>789, 789-\>775, 799, 805 |
+| src/haystack\_integrations/components/generators/google\_genai/chat/utils.py                         |      315 |       23 |      184 |       19 |     90% |235-236, 280-282, 290-\>299, 318-\>323, 362-364, 433-\>323, 496, 506-508, 573, 583-\>585, 586-591, 595-596, 612, 630, 635-636, 720-\>691, 785-\>791, 791-\>777, 801, 807 |
 | src/haystack\_integrations/token\_counters/google\_genai/token\_counter.py                           |       58 |        3 |       18 |        3 |     92% |92, 146-147, 156-\>exit |
-| **TOTAL**                                                                                            | **1339** |   **55** |  **546** |   **51** | **94%** |           |
+| **TOTAL**                                                                                            | **1336** |   **54** |  **544** |   **48** | **94%** |           |
 
 
 ## Setup coverage badge
@@ -22,20 +22,20 @@ Below are examples of the badges you can use in your main branch `README` file.
 
 ### Direct image
 
-[![Coverage badge](https://raw.githubusercontent.com/deepset-ai/haystack-core-integrations/python-coverage-comment-action-data-google_genai/badge.svg)](https://htmlpreview.github.io/?https://github.com/deepset-ai/haystack-core-integrations/blob/python-coverage-comment-action-data-google_genai/htmlcov/index.html)
+[![Coverage badge](https://raw.githubusercontent.com/abhishekacharya200/haystack-core-integrations/python-coverage-comment-action-data-google_genai/badge.svg)](https://htmlpreview.github.io/?https://github.com/abhishekacharya200/haystack-core-integrations/blob/python-coverage-comment-action-data-google_genai/htmlcov/index.html)
 
 This is the one to use if your repository is private or if you don't want to customize anything.
 
 ### [Shields.io](https://shields.io) Json Endpoint
 
-[![Coverage badge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/deepset-ai/haystack-core-integrations/python-coverage-comment-action-data-google_genai/endpoint.json)](https://htmlpreview.github.io/?https://github.com/deepset-ai/haystack-core-integrations/blob/python-coverage-comment-action-data-google_genai/htmlcov/index.html)
+[![Coverage badge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/abhishekacharya200/haystack-core-integrations/python-coverage-comment-action-data-google_genai/endpoint.json)](https://htmlpreview.github.io/?https://github.com/abhishekacharya200/haystack-core-integrations/blob/python-coverage-comment-action-data-google_genai/htmlcov/index.html)
 
 Using this one will allow you to [customize](https://shields.io/endpoint) the look of your badge.
 It won't work with private repositories. It won't be refreshed more than once per five minutes.
 
 ### [Shields.io](https://shields.io) Dynamic Badge
 
-[![Coverage badge](https://img.shields.io/badge/dynamic/json?color=brightgreen&label=coverage&query=%24.message&url=https%3A%2F%2Fraw.githubusercontent.com%2Fdeepset-ai%2Fhaystack-core-integrations%2Fpython-coverage-comment-action-data-google_genai%2Fendpoint.json)](https://htmlpreview.github.io/?https://github.com/deepset-ai/haystack-core-integrations/blob/python-coverage-comment-action-data-google_genai/htmlcov/index.html)
+[![Coverage badge](https://img.shields.io/badge/dynamic/json?color=brightgreen&label=coverage&query=%24.message&url=https%3A%2F%2Fraw.githubusercontent.com%2Fabhishekacharya200%2Fhaystack-core-integrations%2Fpython-coverage-comment-action-data-google_genai%2Fendpoint.json)](https://htmlpreview.github.io/?https://github.com/abhishekacharya200/haystack-core-integrations/blob/python-coverage-comment-action-data-google_genai/htmlcov/index.html)
 
 This one will always be the same color. It won't work for private repos. I'm not even sure why we included it.
 
