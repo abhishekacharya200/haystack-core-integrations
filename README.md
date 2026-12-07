@@ -1,17 +1,17 @@
 # Repository Coverage (vllm)
 
-[Full report](https://htmlpreview.github.io/?https://github.com/deepset-ai/haystack-core-integrations/blob/python-coverage-comment-action-data-vllm/htmlcov/index.html)
+[Full report](https://htmlpreview.github.io/?https://github.com/abhishekacharya200/haystack-core-integrations/blob/python-coverage-comment-action-data-vllm/htmlcov/index.html)
 
 | Name                                                                                    |    Stmts |     Miss |   Branch |   BrPart |   Cover |   Missing |
 |---------------------------------------------------------------------------------------- | -------: | -------: | -------: | -------: | ------: | --------: |
 | src/haystack\_integrations/common/vllm/utils.py                                         |       22 |        0 |        6 |        0 |    100% |           |
-| src/haystack\_integrations/components/embedders/vllm/document\_embedder.py              |      130 |        7 |       32 |        1 |     94% |241-246, 301 |
+| src/haystack\_integrations/components/embedders/vllm/document\_embedder.py              |      126 |        2 |       32 |        2 |     97% |  245, 297 |
 | src/haystack\_integrations/components/embedders/vllm/multivector\_document\_embedder.py |      123 |        0 |       24 |        0 |    100% |           |
 | src/haystack\_integrations/components/embedders/vllm/multivector\_text\_embedder.py     |       68 |        0 |       14 |        0 |    100% |           |
 | src/haystack\_integrations/components/embedders/vllm/text\_embedder.py                  |       62 |        0 |       14 |        0 |    100% |           |
-| src/haystack\_integrations/components/generators/vllm/chat/chat\_generator.py           |       41 |        0 |        8 |        0 |    100% |           |
+| src/haystack\_integrations/components/generators/vllm/chat/chat\_generator.py           |      101 |        4 |       40 |        3 |     95% |89, 118-\>132, 402-\>396, 404-407 |
 | src/haystack\_integrations/components/rankers/vllm/ranker.py                            |      104 |        1 |       30 |        1 |     99% |       265 |
-| **TOTAL**                                                                               |  **550** |    **8** |  **128** |    **2** | **98%** |           |
+| **TOTAL**                                                                               |  **606** |    **7** |  **160** |    **6** | **98%** |           |
 
 
 ## Setup coverage badge
@@ -20,20 +20,20 @@ Below are examples of the badges you can use in your main branch `README` file.
 
 ### Direct image
 
-[![Coverage badge](https://raw.githubusercontent.com/deepset-ai/haystack-core-integrations/python-coverage-comment-action-data-vllm/badge.svg)](https://htmlpreview.github.io/?https://github.com/deepset-ai/haystack-core-integrations/blob/python-coverage-comment-action-data-vllm/htmlcov/index.html)
+[![Coverage badge](https://raw.githubusercontent.com/abhishekacharya200/haystack-core-integrations/python-coverage-comment-action-data-vllm/badge.svg)](https://htmlpreview.github.io/?https://github.com/abhishekacharya200/haystack-core-integrations/blob/python-coverage-comment-action-data-vllm/htmlcov/index.html)
 
 This is the one to use if your repository is private or if you don't want to customize anything.
 
 ### [Shields.io](https://shields.io) Json Endpoint
 
-[![Coverage badge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/deepset-ai/haystack-core-integrations/python-coverage-comment-action-data-vllm/endpoint.json)](https://htmlpreview.github.io/?https://github.com/deepset-ai/haystack-core-integrations/blob/python-coverage-comment-action-data-vllm/htmlcov/index.html)
+[![Coverage badge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/abhishekacharya200/haystack-core-integrations/python-coverage-comment-action-data-vllm/endpoint.json)](https://htmlpreview.github.io/?https://github.com/abhishekacharya200/haystack-core-integrations/blob/python-coverage-comment-action-data-vllm/htmlcov/index.html)
 
 Using this one will allow you to [customize](https://shields.io/endpoint) the look of your badge.
 It won't work with private repositories. It won't be refreshed more than once per five minutes.
 
 ### [Shields.io](https://shields.io) Dynamic Badge
 
-[![Coverage badge](https://img.shields.io/badge/dynamic/json?color=brightgreen&label=coverage&query=%24.message&url=https%3A%2F%2Fraw.githubusercontent.com%2Fdeepset-ai%2Fhaystack-core-integrations%2Fpython-coverage-comment-action-data-vllm%2Fendpoint.json)](https://htmlpreview.github.io/?https://github.com/deepset-ai/haystack-core-integrations/blob/python-coverage-comment-action-data-vllm/htmlcov/index.html)
+[![Coverage badge](https://img.shields.io/badge/dynamic/json?color=brightgreen&label=coverage&query=%24.message&url=https%3A%2F%2Fraw.githubusercontent.com%2Fabhishekacharya200%2Fhaystack-core-integrations%2Fpython-coverage-comment-action-data-vllm%2Fendpoint.json)](https://htmlpreview.github.io/?https://github.com/abhishekacharya200/haystack-core-integrations/blob/python-coverage-comment-action-data-vllm/htmlcov/index.html)
 
 This one will always be the same color. It won't work for private repos. I'm not even sure why we included it.
 
