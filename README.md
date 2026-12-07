@@ -1,16 +1,16 @@
 # Repository Coverage (qdrant-combined)
 
-[Full report](https://htmlpreview.github.io/?https://github.com/deepset-ai/haystack-core-integrations/blob/python-coverage-comment-action-data-qdrant-combined/htmlcov/index.html)
+[Full report](https://htmlpreview.github.io/?https://github.com/abhishekacharya200/haystack-core-integrations/blob/python-coverage-comment-action-data-qdrant-combined/htmlcov/index.html)
 
 | Name                                                                              |    Stmts |     Miss |   Branch |   BrPart |   Cover |   Missing |
 |---------------------------------------------------------------------------------- | -------: | -------: | -------: | -------: | ------: | --------: |
 | src/haystack\_integrations/components/retrievers/qdrant/multivector\_retriever.py |       44 |        0 |        6 |        0 |    100% |           |
-| src/haystack\_integrations/components/retrievers/qdrant/retriever.py              |      129 |        0 |       12 |        0 |    100% |           |
+| src/haystack\_integrations/components/retrievers/qdrant/retriever.py              |      130 |        0 |       12 |        0 |    100% |           |
 | src/haystack\_integrations/components/retrievers/qdrant/utils.py                  |       17 |        0 |        6 |        0 |    100% |           |
 | src/haystack\_integrations/document\_stores/qdrant/converters.py                  |       51 |        0 |       22 |        0 |    100% |           |
-| src/haystack\_integrations/document\_stores/qdrant/document\_store.py             |      871 |       34 |      252 |       25 |     95% |469-470, 528-529, 570-571, 612, 627-629, 647, 662-664, 769-\>766, 790-\>785, 848, 868-\>854, 888-890, 913, 932-\>918, 936, 952-954, 1149-\>1139, 1193-\>1183, 1231-\>1221, 1269-\>1259, 1309-\>1299, 1353-\>1343, 1407-\>1397, 1463-\>1453, 2289-2290, 2308-2310, 2739, 2758-2759, 2818-2819, 2826-2827 |
+| src/haystack\_integrations/document\_stores/qdrant/document\_store.py             |      879 |       33 |      254 |       24 |     95% |480-481, 539-540, 581-582, 623, 638-640, 658, 673-675, 780-\>777, 801-\>796, 859, 879-\>865, 899-901, 924, 943-\>929, 947, 963-965, 1160-\>1150, 1204-\>1194, 1242-\>1232, 1280-\>1270, 1320-\>1310, 1364-\>1354, 1418-\>1408, 1474-\>1464, 2322-2323, 2341-2343, 2791-2792, 2851-2852, 2859-2860 |
 | src/haystack\_integrations/document\_stores/qdrant/filters.py                     |      126 |        5 |       60 |        6 |     94% |48-\>40, 52-\>40, 74, 86, 105, 133-134 |
-| **TOTAL**                                                                         | **1238** |   **39** |  **358** |   **31** | **96%** |           |
+| **TOTAL**                                                                         | **1247** |   **38** |  **360** |   **30** | **96%** |           |
 
 
 ## Setup coverage badge
@@ -19,20 +19,20 @@ Below are examples of the badges you can use in your main branch `README` file.
 
 ### Direct image
 
-[![Coverage badge](https://raw.githubusercontent.com/deepset-ai/haystack-core-integrations/python-coverage-comment-action-data-qdrant-combined/badge.svg)](https://htmlpreview.github.io/?https://github.com/deepset-ai/haystack-core-integrations/blob/python-coverage-comment-action-data-qdrant-combined/htmlcov/index.html)
+[![Coverage badge](https://raw.githubusercontent.com/abhishekacharya200/haystack-core-integrations/python-coverage-comment-action-data-qdrant-combined/badge.svg)](https://htmlpreview.github.io/?https://github.com/abhishekacharya200/haystack-core-integrations/blob/python-coverage-comment-action-data-qdrant-combined/htmlcov/index.html)
 
 This is the one to use if your repository is private or if you don't want to customize anything.
 
 ### [Shields.io](https://shields.io) Json Endpoint
 
-[![Coverage badge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/deepset-ai/haystack-core-integrations/python-coverage-comment-action-data-qdrant-combined/endpoint.json)](https://htmlpreview.github.io/?https://github.com/deepset-ai/haystack-core-integrations/blob/python-coverage-comment-action-data-qdrant-combined/htmlcov/index.html)
+[![Coverage badge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/abhishekacharya200/haystack-core-integrations/python-coverage-comment-action-data-qdrant-combined/endpoint.json)](https://htmlpreview.github.io/?https://github.com/abhishekacharya200/haystack-core-integrations/blob/python-coverage-comment-action-data-qdrant-combined/htmlcov/index.html)
 
 Using this one will allow you to [customize](https://shields.io/endpoint) the look of your badge.
 It won't work with private repositories. It won't be refreshed more than once per five minutes.
 
 ### [Shields.io](https://shields.io) Dynamic Badge
 
-[![Coverage badge](https://img.shields.io/badge/dynamic/json?color=brightgreen&label=coverage&query=%24.message&url=https%3A%2F%2Fraw.githubusercontent.com%2Fdeepset-ai%2Fhaystack-core-integrations%2Fpython-coverage-comment-action-data-qdrant-combined%2Fendpoint.json)](https://htmlpreview.github.io/?https://github.com/deepset-ai/haystack-core-integrations/blob/python-coverage-comment-action-data-qdrant-combined/htmlcov/index.html)
+[![Coverage badge](https://img.shields.io/badge/dynamic/json?color=brightgreen&label=coverage&query=%24.message&url=https%3A%2F%2Fraw.githubusercontent.com%2Fabhishekacharya200%2Fhaystack-core-integrations%2Fpython-coverage-comment-action-data-qdrant-combined%2Fendpoint.json)](https://htmlpreview.github.io/?https://github.com/abhishekacharya200/haystack-core-integrations/blob/python-coverage-comment-action-data-qdrant-combined/htmlcov/index.html)
 
 This one will always be the same color. It won't work for private repos. I'm not even sure why we included it.
 
