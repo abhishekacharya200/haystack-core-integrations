@@ -1,14 +1,15 @@
 # Repository Coverage (mistral)
 
-[Full report](https://htmlpreview.github.io/?https://github.com/deepset-ai/haystack-core-integrations/blob/python-coverage-comment-action-data-mistral/htmlcov/index.html)
+[Full report](https://htmlpreview.github.io/?https://github.com/abhishekacharya200/haystack-core-integrations/blob/python-coverage-comment-action-data-mistral/htmlcov/index.html)
 
-| Name                                                                                 |    Stmts |     Miss |   Branch |   BrPart |   Cover |   Missing |
-|------------------------------------------------------------------------------------- | -------: | -------: | -------: | -------: | ------: | --------: |
-| src/haystack\_integrations/components/converters/mistral/ocr\_document\_converter.py |      106 |        2 |       26 |        0 |     98% |   438-439 |
-| src/haystack\_integrations/components/embedders/mistral/document\_embedder.py        |       12 |        0 |        0 |        0 |    100% |           |
-| src/haystack\_integrations/components/embedders/mistral/text\_embedder.py            |       12 |        0 |        0 |        0 |    100% |           |
-| src/haystack\_integrations/components/generators/mistral/chat/chat\_generator.py     |      130 |        5 |       58 |        7 |     94% |46-\>45, 48-\>40, 293, 359-\>366, 376-377, 431-\>438, 448-449 |
-| **TOTAL**                                                                            |  **260** |    **7** |   **84** |    **7** | **96%** |           |
+| Name                                                                                        |    Stmts |     Miss |   Branch |   BrPart |   Cover |   Missing |
+|-------------------------------------------------------------------------------------------- | -------: | -------: | -------: | -------: | ------: | --------: |
+| src/haystack\_integrations/components/converters/mistral/ocr\_document\_converter.py        |      106 |        2 |       26 |        0 |     98% |   438-439 |
+| src/haystack\_integrations/components/embedders/mistral/document\_embedder.py               |       12 |        0 |        0 |        0 |    100% |           |
+| src/haystack\_integrations/components/embedders/mistral/text\_embedder.py                   |       12 |        0 |        0 |        0 |    100% |           |
+| src/haystack\_integrations/components/generators/mistral/chat/chat\_generator.py            |      186 |       10 |       80 |        9 |     93% |57-\>56, 59-\>51, 140, 160-\>170, 166, 370, 444-445, 507-508, 551-\>545, 553-556 |
+| src/haystack\_integrations/components/generators/mistral/chat/responses\_chat\_generator.py |       19 |        0 |        2 |        0 |    100% |           |
+| **TOTAL**                                                                                   |  **335** |   **12** |  **108** |    **9** | **95%** |           |
 
 
 ## Setup coverage badge
@@ -17,20 +18,20 @@ Below are examples of the badges you can use in your main branch `README` file.
 
 ### Direct image
 
-[![Coverage badge](https://raw.githubusercontent.com/deepset-ai/haystack-core-integrations/python-coverage-comment-action-data-mistral/badge.svg)](https://htmlpreview.github.io/?https://github.com/deepset-ai/haystack-core-integrations/blob/python-coverage-comment-action-data-mistral/htmlcov/index.html)
+[![Coverage badge](https://raw.githubusercontent.com/abhishekacharya200/haystack-core-integrations/python-coverage-comment-action-data-mistral/badge.svg)](https://htmlpreview.github.io/?https://github.com/abhishekacharya200/haystack-core-integrations/blob/python-coverage-comment-action-data-mistral/htmlcov/index.html)
 
 This is the one to use if your repository is private or if you don't want to customize anything.
 
 ### [Shields.io](https://shields.io) Json Endpoint
 
-[![Coverage badge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/deepset-ai/haystack-core-integrations/python-coverage-comment-action-data-mistral/endpoint.json)](https://htmlpreview.github.io/?https://github.com/deepset-ai/haystack-core-integrations/blob/python-coverage-comment-action-data-mistral/htmlcov/index.html)
+[![Coverage badge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/abhishekacharya200/haystack-core-integrations/python-coverage-comment-action-data-mistral/endpoint.json)](https://htmlpreview.github.io/?https://github.com/abhishekacharya200/haystack-core-integrations/blob/python-coverage-comment-action-data-mistral/htmlcov/index.html)
 
 Using this one will allow you to [customize](https://shields.io/endpoint) the look of your badge.
 It won't work with private repositories. It won't be refreshed more than once per five minutes.
 
 ### [Shields.io](https://shields.io) Dynamic Badge
 
-[![Coverage badge](https://img.shields.io/badge/dynamic/json?color=brightgreen&label=coverage&query=%24.message&url=https%3A%2F%2Fraw.githubusercontent.com%2Fdeepset-ai%2Fhaystack-core-integrations%2Fpython-coverage-comment-action-data-mistral%2Fendpoint.json)](https://htmlpreview.github.io/?https://github.com/deepset-ai/haystack-core-integrations/blob/python-coverage-comment-action-data-mistral/htmlcov/index.html)
+[![Coverage badge](https://img.shields.io/badge/dynamic/json?color=brightgreen&label=coverage&query=%24.message&url=https%3A%2F%2Fraw.githubusercontent.com%2Fabhishekacharya200%2Fhaystack-core-integrations%2Fpython-coverage-comment-action-data-mistral%2Fendpoint.json)](https://htmlpreview.github.io/?https://github.com/abhishekacharya200/haystack-core-integrations/blob/python-coverage-comment-action-data-mistral/htmlcov/index.html)
 
 This one will always be the same color. It won't work for private repos. I'm not even sure why we included it.
 
